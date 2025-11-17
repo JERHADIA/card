@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Four card feature section</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body{
+      margin: 0;
+      padding: 0;
+    }
+
+    .section{
+      margin: 2px;
+      padding: 30px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .head{
+      /* background-color: brown; */
+      text-align: center;
+      line-height: 22px;
+      margin: 20px;
+    }
+
+    .head h2{
+      color: hsl(212, 6%, 44%);
+      font-size: 30px;
+      font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+      font-weight: lighter;
+    }
+
+    .head h1{
+      font-size: 32px;
+      font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      color:  hsl(234, 12%, 34%);
+    }
+
+    .head p{
+      font-size: 14px;
+      font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+      font-weight: lighter;
+    }
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      margin: 10px;
+      padding: 5px;
+      margin-left: 80px;
+    }      
+
+
+    .middle{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 10px;
+    }
+   
+    .div1{
+      background-color: white;
+      border: 1px solid #eee;
+      border-top: 6px solid hsl(180, 62%, 55%);
+      padding: 20px;
+      margin: 30px;
+      text-align: left;
+      box-shadow: 0 1px 1px;
+    }
+
+    .div1 h4, .div2 h4, .div3 h4, .div4 h4{
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      font-size: 20px;
+      text-align: left;
+      color:  hsl(234, 12%, 34%);
+    }
+
+    .div1 p, .div2 p, .div3 p, .div4 p{
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      font-size: 14px;
+      text-align: left;
+      color: hsl(212, 6%, 44%) ;
+    }
+
+    .div2{
+       background-color: white;
+      border: 1px solid #eee;
+      border-top: 6px solid hsl(0, 78%, 62%);
+      padding: 20px;
+      margin:30px;
+      text-align: left;
+      box-shadow: 0 1px 1px;
+    }
+
+    .div3{
+      background-color: white;
+      border: 1px solid #eee;
+      border-top: 6px solid hsl(34, 97%, 64%);
+      padding: 20px;
+      margin: 30px;
+      text-align: left;
+      box-shadow: 0 1px 1px;
+    }
+
+    .div4{
+      background-color: white;
+      border: 1px solid #eee;
+      border-top: 6px solid hsl(212, 86%, 64%);
+      padding: 20px;
+      margin: 30px;
+      text-align: left;
+      box-shadow: 0 1px 1px;
+    }
+
+    .div1 img, .div2 img, .div3 img, .div4 img {
+      width: 50px;
+      height: 50px;
+      float: right;
+      display: block;
+      margin-top: 20px;
+    }
+
+    .attribution { font-size: 11px; text-align: center; } 
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>-
+</head>
+<body>
+  <div class="section">  
+
+    <div class="head">
+     <h2> Reliable, efficient delivery</h2>
+     <h1> Powered by Technology</h1> 
+
+     <p>Our Artificial Intelligence powered tools use millions of project </br>data points 
+        to ensure that your project is successful </p>
+
+    </div>
+
+    <div class="container">
+
+      <div class="div1">
+        <h4> Supervisor</h4>
+       <p>Monitors activity to identify project roadblocks </p> 
+       <img src="./images/icon-supervisor.svg">
+      </div>
+
+      <div class="middle">
+
+        <div class="div2">
+          <h4> Team Builder</h4>
+          <p> Scans our talent network to create the optimal team for your project</p>
+          <img src="./images/icon-team-builder.svg">
+        </div>
+
+        <div class="div3">
+          <h4>Karma </h4>
+          <p> Regularly evaluates our talent to ensure quality</p>
+          <img src="./images/icon-karma.svg">
+        </div>
+        
+      </div>
+
+      <div class="div4">
+       <h4>Calculator </h4>
+       <p>Uses data from past projects to provide better delivery estimates </p> 
+       <img src="./images/icon-calculator.svg">
+      </div>
+      
+    </div> 
+  
+  </div>
+  
+  
+  <footer>
+    <p class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by <a href="#">Your Name Here</a>.
+    </p>
+  </footer>
+</body>
+</html>
